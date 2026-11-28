@@ -1,6 +1,6 @@
 cask "pillbox" do
-  version "0.13.0"
-  sha256 "4c473db86a1a6b7547c525fc2f2a2664caf3a933a2c818bf0be4fa7ffb3b9d34"
+  version "0.14.0"
+  sha256 "cce24116421f337d3ce2ce68a57c45a8f4ec553c264bb9c19d95cd1a94fcd0f2"
 
   url "https://github.com/Arrows78/Pillbox/releases/download/v#{version}/Pillbox-#{version}.zip"
   name "Pillbox"
